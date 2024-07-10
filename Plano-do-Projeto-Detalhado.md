@@ -1,6 +1,6 @@
 ## Definição detalhada dos requisitos
 
-## RQF001: As tarefas devem conter: Título, Descrição, URL, Data e Hora do Tarefa
+****RQF001: As tarefas devem conter: Título, Descrição, URL, Data e Hora do Tarefa
 
 Uma tarefa deve ter as seguintes propriedades
 1. Título, com 120 caracteres e valor obrigatório
