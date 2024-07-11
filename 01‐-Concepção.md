@@ -8,13 +8,13 @@ Detalhes do Projeto: O candidato é livre para adicionar propriedades, regras de
 
 Requisitos Funcionais
 
-* **RQF001**: As tarefas devem conter: Título, Descrição, URL, Data e Hora do Tarefa
+* **RQF001**: As tarefas devem conter: Título, Descrição, URL, Data e Hora do Tarefa.
 
-* **RQF002**: O workflow das tarefas serão: Para fazer(To Do), Fazendo (Doing) e Feito (Done)
+* **RQF002**: O workflow das tarefas serão: Para fazer(To Do), Fazendo (Doing) e Feito (Done).
 
 * **RQF003**: Cada tarefa deve estar associada a uma lista.
 
-* **RQF004**: Cada tarefa deve conter um checklist
+* **RQF004**: Cada tarefa deve conter um checklist.
 
 
 
