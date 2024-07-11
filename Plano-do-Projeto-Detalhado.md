@@ -24,7 +24,12 @@ RQF004: Cada tarefa deve conter um checklist
 O checklist é uma subdivisão da tarefa. Por exemplo
 
 -> Lista: Estudo
+
 ---> Tarefa "Entregar o TechChanllenge da Pós-Gradução Fiap"
+
 ----> Checklist "Entregar fase 1"
+
 ----> Checklist "Entregar fase 2"
+
 ----> Checklist "Entregar fase 3"
+
