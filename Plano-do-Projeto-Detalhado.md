@@ -59,6 +59,16 @@ Os principais patterns usados são:
 1. Service: Contém a lógica de negócio.
 
 
+## Principais bibliotecas utilizados no projeto
+
+Carter: Utilizada para organizar os endpoints na API.
+FuentValidation: Executa as validações dos campos da entidade.
+EntityFramework: Executa a conexão com o banco para fins de persistência.
+Dapper: Executa a conexão com o banco para consulta.
+Bogus: Dados "fake" para teste.
+FluentAssertions:  Oferece um código de teste "fluído" e mais fácil de ler as asserções.
+Moq: Permite testar classes sem executar aquelas que fazem acesso ao dado como a repository.
+xUnit: Biblioteca de testes.
 
 
 
