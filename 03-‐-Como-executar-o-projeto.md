@@ -8,11 +8,8 @@ _Isso iniciará todos os serviços definidos no docker-compose.yml em segundo pl
 
 ***
 
-Se precisar parar o serviço:
+Se precisar parar o serviço: `docker-compose down`
 
-`docker-compose down`
-
-Se precisar subir alguma correção:
-`docker-compose build`
+Se precisar subir alguma correção: `docker-compose build`
 
 
