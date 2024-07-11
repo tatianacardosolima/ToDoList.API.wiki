@@ -61,14 +61,14 @@ Os principais patterns usados são:
 
 ## Principais bibliotecas utilizados no projeto
 
-Carter: Utilizada para organizar os endpoints na API.
-FuentValidation: Executa as validações dos campos da entidade.
-EntityFramework: Executa a conexão com o banco para fins de persistência.
-Dapper: Executa a conexão com o banco para consulta.
-Bogus: Dados "fake" para teste.
-FluentAssertions:  Oferece um código de teste "fluído" e mais fácil de ler as asserções.
-Moq: Permite testar classes sem executar aquelas que fazem acesso ao dado como a repository.
-xUnit: Biblioteca de testes.
+1. Carter: Utilizada para organizar os endpoints na API.
+2. FuentValidation: Executa as validações dos campos da entidade.
+3. EntityFramework: Executa a conexão com o banco para fins de persistência.
+4. Dapper: Executa a conexão com o banco para consulta.
+5. Bogus: Dados "fake" para teste.
+6. FluentAssertions:  Oferece um código de teste "fluído" e mais fácil de ler as asserções.
+7. Moq: Permite testar classes sem executar aquelas que fazem acesso ao dado como a repository.
+8. xUnit: Biblioteca de testes.
 
 
 
