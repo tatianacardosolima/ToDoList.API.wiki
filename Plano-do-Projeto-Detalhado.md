@@ -14,12 +14,12 @@ Uma tarefa deve ter as seguintes propriedades
 O sistema deve disponibilizar um endpoint para alterar o status da tarefa.
 O usuário poderá avançar no status ou voltar conforme for necessário.
 
-**RQF003: Cada tarefa deve estar associada a uma lista.
+**RQF003: Cada tarefa deve estar associada a uma lista.**
 
 O sistema deve disponibilizar endpoints para gerenciamento da lista.
 Essa lista servirá para agrupar as tarefas. Por exemplo: Compras, Trabalho, Estudo.
 
-RQF004: Cada tarefa deve conter um checklist
+**RQF004: Cada tarefa deve conter um checklist**
 
 O checklist é uma subdivisão da tarefa. Por exemplo
 
@@ -32,4 +32,35 @@ O checklist é uma subdivisão da tarefa. Por exemplo
 ----> Checklist "Entregar fase 2"
 
 ----> Checklist "Entregar fase 3"
+
+## Definição da Arquitetura
+
+Para esse projeto foi definido uma arquitetura simples baseada em camadas seguindo o padrão da arquitetura limpa com testes e fácil de manter.
+
+_A solution ficará divida em 7 projetos_
+
+1. API: Projeto responsável pelos endpoints.
+2. Domain: Projeto responsável pelas regras de negócio.
+3. Shared: Projeto responsável por guardar as classes abstratas, interfaces e funções úteis para o projeto.
+4. Infrastructure.Read: responsável por prover as consultas na base de dados.
+5. Infrastructure.Write: responsável por guarantir a persistência dos dados.
+6. Testes Unitários: Projeto responsável por testes sem acesso ao banco ou dado externo.
+7. Testes de Integração: Projeto responsável por testes na api com acesso ao banco de dados ou dados externo.
+
+![image](https://github.com/tatianacardosolima/ToDoList.API/assets/166625560/9a45d10a-33d3-4afd-8b4f-53ac5d2dc08c)
+
+
+Os principais patterns usados são:
+
+1. Entity: Utilizado para representar objetos de negócio ou dados persistentes com suas propriedades e métodos associados, mapeados para entidades de banco de dados.
+1. Factory: Implementado para criar entitades.
+1. Repository: Usado para abstrair o acesso aos dados, é uma interface comum para operações de consulta, inserção, atualização e exclusão de entidades. 
+1. Provider: Empregado para encapsular as queries de consulta aos dados
+1. Service: Contém a lógica de negócio.
+
+
+
+
+
+
 
