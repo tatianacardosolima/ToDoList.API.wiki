@@ -75,7 +75,7 @@ Os principais patterns usados são:
 
 ## Observações
 
-1. O uso da bilbioteca Dapper e EntityFramework juntas foi apenas para demonstração do código, foi inspirada no estilo arquitetura CQRS, mas a base de dados é a mesma.
+1. O uso da bilbioteca Dapper e EntityFramework juntas foi apenas para demonstração do código, foi inspirada no estilo arquitetural CQRS, mas a base de dados é a mesma.
 2. O uso da biblioteca Carter foi para mostrar uma outra forma de criar endpoints, como contraponto da classe Controller.
 
 
