@@ -18,6 +18,6 @@ Se precisar subir alguma correção: `docker-compose build`
 Executar o script sql https://github.com/tatianacardosolima/ToDoList.API/blob/main/script.sql
 
 ***
-Acesso o swagger dessa forma:
+Acessar o swagger dessa forma:
 http://localhost:5005/swagger/index.html
 
