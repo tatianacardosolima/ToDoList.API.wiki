@@ -49,14 +49,16 @@ _A solution ficará divida em 7 projetos_
 
 ![image](https://github.com/tatianacardosolima/ToDoList.API/assets/166625560/9a45d10a-33d3-4afd-8b4f-53ac5d2dc08c)
 
-
 Os principais patterns usados são:
 
 1. Entity: Utilizado para representar objetos de negócio ou dados persistentes com suas propriedades e métodos associados, mapeados para entidades de banco de dados.
-1. Factory: Implementado para criar entitades.
-1. Repository: Usado para abstrair o acesso aos dados, é uma interface comum para operações de consulta, inserção, atualização e exclusão de entidades. 
-1. Provider: Empregado para encapsular as queries de consulta aos dados
-1. Service: Contém a lógica de negócio.
+2. Factory: Implementado para criar entitades.
+3. Repository: Usado para abstrair o acesso aos dados, é uma interface comum para operações de consulta, inserção, atualização e exclusão de entidades. 
+4. Provider: Empregado para encapsular as queries de consulta aos dados
+5. Service: Contém a lógica de negócio.
+
+## Diagrama das classes Services
+![image](https://github.com/user-attachments/assets/2d8c4f1d-d194-4b55-876d-5cb3d94b8642)
 
 
 ## Principais bibliotecas utilizados no projeto
