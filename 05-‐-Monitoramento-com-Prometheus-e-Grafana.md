@@ -14,3 +14,10 @@ http://localhost:9090/
 
 # 5. Acessar o Grafana
 http://localhost:3000/
+
+# 6. Observações sobre Monitoramento
+
+Como exemplo criei um Middleware para adicionar novas métricas, porém como é um sistema simples não faz muito sentindo ter métricas, além daquelas que o Prometheus já disponibiliza como padrão. Portanto, esse Middleware serve apenas como demonstração de código.
+
+
+
