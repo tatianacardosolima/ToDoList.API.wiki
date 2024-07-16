@@ -33,7 +33,27 @@ O checklist é uma subdivisão da tarefa. Por exemplo
 
 ----> Checklist "Entregar fase 3"
 
+**RQF005: O sistema deve ser acessado através de autenticação por e-mail e senha.**
+
+O sistema deve armazenar os dados de cada usuário: email, senha e nome completo.
+
+**RQF006: O sistema deve ser permitir marcar uma pessoa como responsável dessa tarefa.**
+
+Você pode escolher pessoas conhecidas para realizar uma determinada tarefa.
+
+
 ## Definição da Arquitetura
+
+Serão 3 microserviços:
+
+1. API de Autenticação
+2. API(gRPC) de Usuários
+3. API(Rest) de Lista de Tarefas 
+
+_A escolha do framework gRPC serve apenas como demonstração de código. Para este caso, também seria uma solução válida uma API Rest._
+
+
+***
 
 Para esse projeto foi definido uma arquitetura simples baseada em camadas seguindo o padrão da arquitetura limpa com testes e fácil de manter.
 
