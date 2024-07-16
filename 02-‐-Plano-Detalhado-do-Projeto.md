@@ -55,7 +55,7 @@ _A escolha do framework gRPC serve apenas como demonstração de código. Para e
 
 ***
 
-# ## ### TODO LIST API
+### TODO LIST API
 Para esse projeto foi definido uma arquitetura simples baseada em camadas seguindo o padrão da arquitetura limpa com testes e fácil de manter.
 
 _A solution ficará divida em 7 projetos_
