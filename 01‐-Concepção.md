@@ -15,6 +15,7 @@ Requisitos Funcionais
 
 * **RQF004**: Cada tarefa deve conter um checklist.
 
+* **RQF005**: O sistema deve ser acessado através de autenticação por e-mail e senha.
 
 
 
