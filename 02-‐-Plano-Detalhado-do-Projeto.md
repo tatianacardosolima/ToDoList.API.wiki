@@ -54,7 +54,12 @@ _A escolha do framework gRPC serve apenas como demonstração de código. Para e
 
 
 ***
+### GRPC USER API
+Para este projeto defini que arquitetura será baseada no framework gRPC, o motivo é apenas para demonstração de como poderíamos utilizar esse framework no nosso dia-a-dia como desenvolvedores.
 
+
+
+***
 ### TODO LIST API
 Para esse projeto foi definido uma arquitetura simples baseada em camadas seguindo o padrão da arquitetura limpa com testes e fácil de manter.
 
