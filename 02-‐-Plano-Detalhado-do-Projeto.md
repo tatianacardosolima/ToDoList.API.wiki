@@ -50,6 +50,9 @@ Serão 3 microserviços:
 2. API(gRPC) de Usuários
 3. API(Rest) de Lista de Tarefas 
 
+E uma API Gateway para gerenciar as 3 APIs:
+--> ToDoList.Aggregator
+
 _A escolha do framework gRPC serve apenas como demonstração de código. Para este caso, também seria uma solução válida uma API Rest._
 
 
