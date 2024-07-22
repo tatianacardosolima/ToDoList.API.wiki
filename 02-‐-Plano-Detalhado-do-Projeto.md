@@ -52,6 +52,8 @@ Serão 3 microserviços:
 
 E uma API Gateway para gerenciar as 3 APIs:
 --> ToDoList.Aggregator
+![TodoList drawio](https://github.com/user-attachments/assets/abf9b0e8-83ef-4edd-a26f-ea141850d74b)
+
 
 _A escolha do framework gRPC serve apenas como demonstração de código. Para este caso, também seria uma solução válida uma API Rest._
 
