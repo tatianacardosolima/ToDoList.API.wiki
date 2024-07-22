@@ -50,8 +50,9 @@ Serão 3 microserviços:
 2. API(gRPC) de Usuários
 3. API(Rest) de Lista de Tarefas 
 
-E uma API Gateway para gerenciar as 3 APIs:
+E uma API Gateway para gerenciar as 2 APIs: Usuários e Lista de Tarefas
 --> ToDoList.Aggregator
+
 ![TodoList drawio](https://github.com/user-attachments/assets/abf9b0e8-83ef-4edd-a26f-ea141850d74b)
 
 
